@@ -1,0 +1,6 @@
+# Speakers
+# Format: id|displayName|assistantName
+hallway|Hallway Speaker|hallway speaker
+kitchen|Kitchen Speaker|kitchen speaker
+living_room|Living Room Speaker|living room speaker
+bedroom|Bedroom Speaker|bedroom speaker

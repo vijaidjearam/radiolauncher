@@ -1,0 +1,3 @@
+The actual gradle-wrapper.jar is fetched automatically by the GitHub Actions
+workflow using the 'gradle/gradle-build-action' action.
+To generate it locally run: gradle wrapper --gradle-version 8.2

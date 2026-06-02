@@ -1,0 +1,12 @@
+# Radio Stations
+# Format: name|frequency|tuneInQuery|genre
+BBC Radio 1|BBC Radio 1|BBC Radio 1|Pop
+Capital FM|95.8 FM|Capital FM|Pop
+Classic FM|Classic FM|Classic FM|Classical
+Magic Radio|Magic 105.4|Magic 105.4|Easy Listening
+TalkSPORT|TalkSPORT|TalkSPORT|Sports
+Virgin Radio UK|Virgin Radio UK|Virgin Radio UK|Rock
+Jazz FM|Jazz FM|Jazz FM|Jazz
+Heart FM|Heart FM|Heart FM|Pop
+Kiss 100|100 FM|Kiss 100|Dance
+Absolute Radio|105.8 FM|Absolute Radio|Rock
